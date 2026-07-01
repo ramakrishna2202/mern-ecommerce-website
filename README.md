@@ -18,7 +18,6 @@ A full-stack e-commerce website built using React.js, Node.js, Express.js, and M
 ### Frontend
 
 * React.js
-* Axios
 
 ### Backend
 
@@ -31,4 +30,5 @@ A full-stack e-commerce website built using React.js, Node.js, Express.js, and M
 
 ## Author
 
-Mahesh Anjan Kumar
+Ramakrishna Madala
+
