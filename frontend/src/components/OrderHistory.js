@@ -5,7 +5,7 @@ function OrderHistory() {
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/orders")
+    axios.get("https://mern-ecommerce-website-2mdk.onrender.com/api/orders")
       .then((response) => {
         setOrders(response.data);
       })

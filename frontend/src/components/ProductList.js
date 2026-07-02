@@ -7,7 +7,7 @@ function ProductList() {
   const [cart, setCart] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/products")
+    axios.get("https://mern-ecommerce-website-2mdk.onrender.com/api/products")
       .then((response) => {
         setProducts(response.data);
       })
@@ -44,7 +44,7 @@ function ProductList() {
 
   try {
     await axios.post(
-      "http://localhost:5000/api/orders",
+      "https://mern-ecommerce-website-2mdk.onrender.com/api/orders",
       {
         products: cart,
         totalAmount: totalAmount

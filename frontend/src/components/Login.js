@@ -8,7 +8,7 @@ function Login() {
   const loginUser = async () => {
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/users/login",
+        "https://mern-ecommerce-website-2mdk.onrender.com/api/users/login",
         {
           email,
           password
